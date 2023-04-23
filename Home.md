@@ -3,6 +3,16 @@ Welcome to the bitquant-vasp wiki!
 
 -- General status (20230423)
 
+I've been pretty quiet because I don't want to make a big announcement and fail
+to deliver.  If it turned out that it was just too difficult to set up my own
+exchange, I would have had the option of just backing off.  However, at this
+point I have the software in good enough shape so that we can to for launch.
+
+One thing about the exchange I am setting up is that the amounts are going to be
+intentionally low.  I don't think there will be more than USD 10k ever on the exchange
+and I am intending to focus on users in East Africa that are going to be doing 20 USD
+transactions.  
+
 The good news is that we have plenty of time before 1 June, and I plan to file the
 corporation paper work after 1 May.  The issue with filing the corporate paperwork
 is while the fees are relatively low, the work you have to do to maintain a HK
