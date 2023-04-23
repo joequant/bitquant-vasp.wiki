@@ -17,6 +17,8 @@ gotchas
 ** you have to use v2 recaptcha
 ** the password you use to connect to smtp server is a special app password which you have to generate
 ** the username to smtp has to be the full name of the account
+* I had to remove HK from the blacklist and then replace all of the "country" with "country/region" (i.e.
+people are really s
 
 One nice thing is that the system puts out a lot of logs and you have access to source so
 that you can see what is going on any why something broke.  Also rebuilding the system turns
