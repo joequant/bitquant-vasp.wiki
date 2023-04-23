@@ -1,5 +1,25 @@
 Welcome to the bitquant-vasp wiki!
 
+
+-- General status (20230423)
+
+The good news is that we have plenty of time before 1 June, and I plan to file the
+corporation paper work after 1 May.  The issue with filing the corporate paperwork
+is while the fees are relatively low, the work you have to do to maintain a HK
+corporation is annoying.  It is not that much work, but you will get hit by fines
+and bad legal experiences if you miss a deadline or fail to file a form, and 
+so I don't want to set up a company just to have to unwind it.
+
+The thing is that I have some existing companies, but for the VASP, right now I am 
+inclined to create a fresh company so that I don't end up with any legacy.
+
+Also next week Julia Leung of the SFC is having a lunch time talk with Bloomberg, and also
+HKMA is having a big meeting with the banks and crypto firms on the 28th.
+
+In my case, I don't need a bank account for my company since I am going full crypto.  
+If need cash, then I just go old school and find an OTC trader in Tsimsatsui and just
+convert crypto to paper fiat.
+
 - tech notes (20230423)
 
 Having good progress getting OpenCEX up and running.  The issues I have run into are
