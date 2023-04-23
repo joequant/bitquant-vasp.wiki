@@ -1,7 +1,8 @@
 Welcome to the bitquant-vasp wiki!
 
 
--- General status (20230423)
+General status (20230423)
+-------------------------
 
 I've been pretty quiet because I don't want to make a big announcement and fail
 to deliver.  If it turned out that it was just too difficult to set up my own
@@ -30,7 +31,8 @@ In my case, I don't need a bank account for my company since I am going full cry
 If need cash, then I just go old school and find an OTC trader in Tsimsatsui and just
 convert crypto to paper fiat.
 
-- tech notes (20230423)
+Tech notes (20230423)
+---------------------
 
 Having good progress getting OpenCEX up and running.  The issues I have run into are
 configuration issues and things were the result of configuration.  The legal deadline
