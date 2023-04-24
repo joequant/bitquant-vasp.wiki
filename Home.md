@@ -1,5 +1,58 @@
 Welcome to the bitquant-vasp wiki!
 
+Regulatory notes (20230424)
+---------------------------
+
+So one thing that I like about Hong Kong is that it is small and that everyone
+ends up knowing everyone else and it turns out to be a small community.  So the
+thing about the SFC is that one thing that I like about them is that they are open
+to listening to people and they have very good motives.
+
+However, the issue with HK regulation is that the regulators in Singapore and Dubai 
+see themselves as airline pilots whereas HK regulators tend to see themselves as
+football referees.  So the good thing is that they will listen to people and then
+make policy accordingly.  The trouble with this system is that they tend to less to
+a small subset of the HK community (i.e. they listen to bankers in Central) and so
+when it comes to policy, some voices are underrepresented or not represented at all.
+
+In particular, the people that the SFC listens to you almost universally have legal
+and finance backgrounds and do not have technological backgrounds.  The way that things
+have worked in the past in Hong Kong are that the finance and marketing people make the
+decisions and then then tech people just are seen as maids and drivers.  The trouble 
+with this is that a lot of policy decisions fundamentally involve tech.  In particular
+a system which relies on public consultations for existing businesses does not take 
+into account the interests of businesses that do not exist.
+
+As an example of how tech affects policy, the fact that I can put together an exchange
+in a month or two is something that I don't think the SFC is aware of, and the fact
+that the licensing system that the SFC is putting together will just kill any new technology
+is something they also are not aware of.  Now if there were some industry group that could
+put those issues on the table, I could just save myself some time and do other things but
+there are none.
+
+Finally the SFC (like much of the Hong Kong government) are great administrators but lousy politicians.  So
+the Hong Kong bureaucracy was set up so that all of the big decisions were made inn London and
+the local civil service just received instructions and carried them out.  The problem is that
+crypto regulation involves issues that are way way outside of a simple administrative issue.
+So the SFC just wants someone to tell them what to do.  There's no real set up for doing this
+so that in the end the SFC listens to the "Central crowd" (i.e. bankers and real estate moguls)
+to tell them what to do.  The issue then is that there are significant groups outside of this
+small circle, that the SFC has to get input from.  At this point we get into issues about how 
+Hong Kong is run and global geopolitics.
+
+Tech notes (20230423)
+---------------------
+
+Just FYI.  If anyone wants to set up their own exchange before the 1 June 2023
+deadline contact me on telegram on @joequanthk.  I am helping some people get 
+exchanges up and running.  While I do not have the time to set up any more 
+exchanges, I can help with letting people know what has to be done.  In particular,
+it will save a ton of development time/effort to use the same exchange platform.
+
+Also I am pretty active on both the Bitcoin Association of Hong Kong telegram
+group and the Fintech Association of Hong Kong slack group.  The other thing is
+that I will be attending the lunchtime event sponsored by Bloomberg to discuss
+with the head of SFC.
 
 General status (20230423)
 -------------------------
