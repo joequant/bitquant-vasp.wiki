@@ -1,5 +1,71 @@
 Welcome to the bitquant-vasp wiki!
 
+Regulatory notes (20230425)
+---------------------------
+One thing about the Hong Kong administration is that they turn out to be excellent
+administrators but lousy politicians.  This is because Hong Kong administration 
+is based on the colonial model in which all of the important decisions were made in
+London and just communicated to local administrators.  Much of the Hong Kong government
+(and Hong Kong society) has not got the memo that the British Empire fell a few decades
+ago.  
+
+You would think that they would take their orders from Beijing.  The trouble with this
+is that China is freaking huge, and Beijing is just totally overwhelmed with running
+a nation of 1.4 billion people to micromanage things.  So this means that Hong Kong has
+to figure things out for itself.
+
+But one thing that makes dealing with the HK government a lot less frustrating is to 
+imagine that they are just robots.  Whenever I hear the SFC staff talk, I just imagine
+that they are robots, and this massively decreases the frustration.  The trouble is that
+the robots are looking for someone to tell them what to do, and if you have ten different
+people telling them to do ten different things, they react badly, and if they have to
+come up with a vision, they also react badly.
+
+I am looking forward to Julia Leung's talk at Bloomberg on Thursday, but my impression is
+that the SFC has no vision for developing crypto in Hong Kong, and so they are just relying
+on some one elses vision.  The trouble is that the people that they are listening to are
+mostly interested in perserving the status quo, which I don't think will work.
+
+It turns out that I have a vision for Hong Kong and it is based on the idea of small shop
+keepers and small businesses.  Because HK was a colonial society, the people in the local
+elites were never creative or innovative and most the money they made involved being middlemen.
+The people that really built the city were the people that ran small shops and restaurants,
+and a lot of what they did was just to survive.
+
+So the vision that I have is to have a lot of small exchanges connected by a massive network.
+It turns out that a network of small exchanges gets you fault tolerance because a single node
+cannot bring down the network, but with a network you get massive scale.
+
+
+Technical notes (20230425)
+--------------------------
+Okay I made the first test deposits into the exchange.  The trx deposits weren't
+working at first because I didn't turn on the configuration files and I didn't 
+activate the wallets, but then it worked.  The one gotcha is that I sent a small
+amount of TRX into the wallet for USDT.  Right now I am looking at trying to get
+the private key of the wallet to reverse the transaction.
+
+https://github.com/Polygant/OpenCEX-backend/issues/107
+
+The only show stopper at this point is that I need a mechanism to white list new
+people coming in since the thing I am trying to get from the SFC is a restricted
+license that allows me to just service professional investors.  One reason for this
+restriction is that if the SFC just ignores me and pulls my license, I will go to
+court and demand that the SFC explain what public interest is served if I don't 
+service the general public.
+
+https://github.com/Polygant/OpenCEX-backend/issues/108
+
+I really, really, really like OpenCEX.  It still has some rough spots, but the basic
+architecture is excellent so this is what I like
+
+* open source - I can debug and see what is happening.
+* component architecture - everything runs with a specific component and you can dump
+the logs for a specific component to see what is happening
+* extremely responsive support - the developers on their telegram chat is very good.
+
+So the big advice I have for people doing devops is to get familiar with the logs.
+
 Regulatory notes (20230424)
 ---------------------------
 
