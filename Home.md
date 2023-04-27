@@ -1,5 +1,57 @@
 Welcome to the bitquant-vasp wiki!
+Bloomberg / Julia Leung notes (20230427)
+----------------------------------------
+So I was at Bloomberg headquarters in Hong Kong today listening to SFC head Julia
+Leung at a fireside chat.  Before the start of the meeting, I went to the legendary
+Bloomberg snack bar and had corn nuts and kombucha, and after the talk we got merch
+bags and a box lunch from Morty's.  About 80 people showed up.  Mostly your typical
+Central crowd.
 
+The full interview will be available online and I will post a link to the talk. 
+
+Over all I left the talk pretty hopeful.  Leung seems to be able to see the big picture
+and talked about geopolitics and resilience.  One thing that was interesting was that 
+virtual assets and crypto is only one part of the SFC's agenda, and so a lot of the talk
+was on the SFC working on environmental sustainability issues and carbon neutral work.  One
+thing that the SFC is planning to do is to crack down on "greenwashing" so if you are a company
+or fund that claims to be green and you are not, then the securities regulators will come after 
+you.
+
+As far as crypto, they received 150 responses to the public consultation and they are going 
+through it and will release revised guidelines in May.  The large number of responses is 
+good, because it likely means that a lot of smaller exchanges were responding.  Another term
+that was mentioned is reverse solicitation.  Leung admitted that the SFC has absolutely no
+jurisdiction over overseas exchanges and can do nothing to keep HK residents from using overseas
+exchanges.  I don't think they have a solution as to how to handle this reality, but it was 
+useful that they are aware of it.  The issue is that an exchange is only subject to HK regulation
+if they do "active marketing" in Hong Kong.  The issue is that most of the big global exchanges
+are well known and don't need to actively market in HK.
+
+The most interesting comments that Leung made was when the interviewer asked her to talk about her
+conversations with the other parts of the government.  At that point she talked about the trips 
+she has taken to Beijing to meet with people from the central government and regulators in the Mainland.
+Even for me thinking of the central government as "the government" seemed a but unusual, but what she
+mentioned is that the Central Government sees Hong Kong as absolutely critical for China's geopolitical
+and foreign policy goals.  Beijing is intent on a policy of "anti-decoupling" and it is the policy of
+the central government to have China be more integrated in the world economy.  One thing that Leung
+mentioned was that China wants to connect to new sources of capital and new markets such as the Middle East,
+and Hong Kong is an essential connector role.  Leung mentioned geopolitics several times, and it is
+pretty obvious that China sees Hong Kong as the front lines of a economic and political battle.
+
+The other thing the Leung mentioned is that Hong Kong is very active in international bodies such as
+IOESCO to issue baseline standards on crypto.  What is interesting here is that she didn't address the
+conflict between geopolitical conflict and the use of international bodies by the US to isolate China, but
+I think the strategy is to have Hong Kong be a leader in these areas.
+
+At this point I think what I am doing fits into these goals.  I'm setting up a Hong Kong exchange, but
+a lot of clients will come from India, Middle East, and Africa.
+
+As far as what this means for me.  I think it is likely that the SFC will be reasonable.  They just do
+not have the people to impose heavy limits on cryptoexchanges, and it is likely that most of the licensees
+will be local exchanges.  One thing that I will be interested in is to see who submitted a response to the
+consultation.
+
+Okay, back to work to get the exchange running.
 
 Regulatory notes (20230425)
 ---------------------------
