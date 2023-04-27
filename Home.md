@@ -52,6 +52,9 @@ not have the people to impose heavy limits on cryptoexchanges, and it is likely 
 will be local exchanges.  One thing that I will be interested in is to see who submitted a response to the
 consultation.
 
+So tomorrow is the "big meeting" between crypto companies and the big banks.  The Fintech Association of
+HK will be attending and I made my comments to them so that they can collate and discuss with HKMA.
+
 Okay, back to work to get the exchange running.
 
 Regulatory notes (20230425)
