@@ -1,5 +1,23 @@
 Welcome to the bitquant-vasp wiki!
 
+Tech notes (20230430)
+---------------------
+Still grinding away at the code.  Things are slow, because we are dealing with
+real money, and I want to make sure that things are absolutely solid before 
+putting on real cash.  The main thing that I have been looking at is to understand
+the code and understand the flow of coins, and I have been pretty impressed.  The
+code looks rough but it also looks solid.  One thing that I like is that very little
+of the code is created from scratch, and so it is built very heavily on Django and 
+Celery.
+
+I turned off bot trading for now.  The only big issue right now is that I need 
+mandatory KYC.  Right now the code allows for users to sign on first and then 
+do optional KYC later (i.e. what binance does).  The thing is that for regulatory
+reasons, I need to do mandatory KYC before allowing for trading.  At that point
+it involves figuring out the best way of adding the patch to the code.
+
+
+
 Bloomberg / Julia Leung notes (20230427)
 ----------------------------------------
 So I was at Bloomberg headquarters in Hong Kong today listening to SFC head Julia
