@@ -1,5 +1,27 @@
 Welcome to the bitquant-vasp wiki!
 
+Tech notes (20230501)
+---------------------
+I've started to let some close friends sign onto my exchange.  I think I 
+understand the backend in order to have some confidence in it.  The backend
+docker image sees the code in the main system so I can edit the backend
+by editing the code there and restarting the opencex docker image.  This makes
+it very fast to set up patches.
+
+If there is anything that requires querying or making changes to the data model
+then I can exec manage.py.  This gives me a python shell which I can use to 
+query the underlying data objects.
+
+The big good and bad thing about the system is that it relies on Django to 
+provide services and a lot of making this work involves understanding Django.
+The thing about Django is that a lot of systems involve convention which means
+just writing things in the Django way.
+
+My big issue now is the frontend.  There are some bugs and annoyances, and so 
+what I need to do is to set up a local development environment.  I should be able
+to download OpenCEX-frontend to my local machine.  Set up the config file and 
+point to the backend.
+
 Tech notes (20230430)
 ---------------------
 Still grinding away at the code.  Things are slow, because we are dealing with
