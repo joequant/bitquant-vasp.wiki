@@ -1,5 +1,43 @@
 Welcome to the bitquant-vasp wiki!
 
+Corporate notes (20230501)
+--------------------------
+So I will have to pull some triggers this week.  By the end of the week I will have set up
+the corporate structure for my exchange.  The big headache is that 1) Hong Kong bureaucrats
+are very picky about forms.  I once had to go to court because I missed a filing, and so
+now I have a corporate guy make sure I don't miss any deadlines.
+
+The other issue is that I am a US citizen which means I have to be very careful with what
+I do with offshore companies or else some landmines get hit.  Going into my own tax
+situation is something I'd rather not do in public (although I would be glad to talk about
+it in private).  But it creates headaches, and I have to be careful to be 100% compliant
+with US tax rules.
+
+Regulatory notes (20230501)
+---------------------------
+The SFC published their synopsis of the Bloomberg meeting on the 4/27th
+
+I'm waiting for someone to publish the full meeting transcript.
+
+https://www.sfc.hk/-/media/EN/files/COM/Speech/20230427_Synopsis---CEO-at-Bloomberg-APAC-Policy-Series-English.pdf
+
+What is cool is that there were about eighty people at the meeting and 
+every report that I have seen seems to talk about what happened differently.
+The thing is that she said a lot, and different people just care about different
+things.  For example, the fact that she said that the SFC cannot and will not 
+prevent HK residents from using offshore exchanges happens to be very important
+to me, but no one else seems to have mentioned it.  Also one thing that the SFC
+summary matches my recollection is that it turns out that virtual assets are just
+one part of the agenda.  
+
+The other thing about the Leung is that her main concern seems to be crisis 
+management.  If you look at Leung, her bio is just very different from the previous
+SFC chief who came out of a corporate law background and was very much a lawyer.
+
+The person that I model myself after for these things is Hunter S. Thompson and so
+I am basically doing what he did in Fear and Loathing in Las Vegas, only with fewer
+drugs.  
+
 Tech notes (20230501)
 ---------------------
 I've started to let some close friends sign onto my exchange.  I think I 
