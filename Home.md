@@ -1,5 +1,17 @@
 Welcome to the bitquant-vasp wiki!
 
+Technical notes (20230501)
+--------------------------
+Pretty good news when it comes to the frontend.  What I did was copy local_config to my
+local site and run the frontend using
+```
+yarn install
+yarn build
+yarn preview
+```
+
+And then set the captcha to allow localhost and it worked.
+
 Corporate notes (20230501)
 --------------------------
 So I will have to pull some triggers this week.  By the end of the week I will have set up
