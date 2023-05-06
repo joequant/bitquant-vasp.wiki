@@ -1,5 +1,33 @@
 Welcome to the bitquant-vasp wiki!
 
+Regulatory notes (20230506)
+---------------------------
+One thing about me is that I have been negative about SFC regulation and it's not regulation
+that bothers me but rather they type of regulation.  I would be perfectly happy to talk with
+the SFC about how we are doing the right things, but what I don't want is to be shut down
+because I can't fill out 300 pages of paperwork.
+
+One thing that I plan to do is to keep the assets on the exchange very small.  The reason
+that I am doing this is to target the Africa market where a few hundred USD is a kings ransom.
+In fact I am not planning to may money off of fees, but rather to provide technical services
+and value added services.  Rather than having a mandatory capital requirement, I would be happy
+with exchange limits with an agreed set of protocols for scaling up.
+
+The other issue is bot trading.  In a traditional exchange, having the exchange owner put in
+trades against the customer would be a bad thing.  However, the market structure that I have 
+in mind is different from the standard exchange.  So the idea here is to have the exchange
+work as retail frontends, with the exchange using bots to share liquidity with either defi
+networks, or centralized exchanges, or larger exchanges such as binance.
+
+One thing about HK is that the market structure is likely to be different than Singapore.  One
+thing that I think the SFC had in mind was that you would have HK be the HQ for large global 
+exchanges.  However, the thing about large global exchanges is that they really have no reason to
+get a license and so that the licenses are likely to be set up by small dealers.  
+
+The thing is that the market infrastructure of crypto is so incredibly different from what
+the SFC is used to that they are going to have their hands full figuring out what to do.
+
+
 Technical notes (20230506)
 --------------------------
 Working through the code and exercised withdraws.  The withdraw process is somewhat
