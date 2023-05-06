@@ -2,6 +2,15 @@ Welcome to the bitquant-vasp wiki!
 
 Regulatory notes (20230506)
 ---------------------------
+So one thing that is interesting about financial regulation is that it is inherently political
+because you have different and contradictory goals. and different groups that want different 
+things.  So one thing that I suspect is that the main focus of the SFC under Julia Leung would
+be market stability and economic growth rather than consumer protection, whereas the SFC under
+Ashley Alder was more consumer protection and maintain a level playing field for market participants.
+
+
+Regulatory notes (20230506)
+---------------------------
 One thing about me is that I have been negative about SFC regulation and it's not regulation
 that bothers me but rather they type of regulation.  I would be perfectly happy to talk with
 the SFC about how we are doing the right things, but what I don't want is to be shut down
