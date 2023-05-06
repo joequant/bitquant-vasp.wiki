@@ -1,5 +1,26 @@
 Welcome to the bitquant-vasp wiki!
 
+Technical notes (20230506)
+--------------------------
+Working through the code and exercised withdraws.  The withdraw process is somewhat
+complicated but that is intentional since you obviously have to be careful with
+removing funds with withdrawals.
+
+So the process is
+
+1) Set limits.  It turns out that each user is set up with a withdrawal limit and that
+limit is set with various levels.  One mistake I made was to delete all withdrawal limits
+and it turns out that if you do that you just end up with users with level withdrawal limits.
+
+The next step is to have someone confirm the withdraw request, and the final step is to have
+one last person enter in the master password to push out the funds from the hot wallet.  Also
+funds have to have been moved from the cold wallet to the hot wallet.
+
+The other thing I have been looking at is BOT trading.  It turns out that there is an internal
+bot that just draws the graphs.  I would like to some bot trading and I think I can get copy 
+the bot code from the backend to run the frontend.
+
+
 Technical notes (20230501)
 --------------------------
 Pretty good news when it comes to the frontend.  What I did was copy local_config to my
