@@ -1,5 +1,21 @@
 Welcome to the bitquant-vasp wiki!
 
+Technical notes (20230512)
+-------------------------
+I was able to upgrade my 1.3.0 installation to 1.4.0.  For the backend and the frontend I just merged
+the code from upstream to with my production fixes.  There were no model or database changes.
+
+The big new addition is a very nice looking admin panel.  To get that integrated I just looked at the
+source code and modified the docker-compose files to include the admin image and also did a manual clone
+of the admin js code into my /app/opencex.
+
+My repo at joequant/OpenCEX has some changes since I run multiple instances of OpenCEX so I save the config
+file for each one.  It was rather straightforward to integrate the fixes into my changes.
+
+Migrations are always scary, but in this case I was able to get the new system upgraded in a few hours.  As
+with a lot of things, open source makes things much easier since I was able to review the commits, and since
+there were no database changes, it looked pretty safe to go ahead.
+
 Regulatory notes (20230512)
 ---------------------------
 Was at a meeting of a HK industry group talking about virtual assets.  You had two industry groups 
