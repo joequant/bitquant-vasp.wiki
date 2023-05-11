@@ -2,6 +2,39 @@ Welcome to the bitquant-vasp wiki!
 
 Regulatory notes (20230506)
 ---------------------------
+
+I had someone ask if a bank account in Hong Kong is required in order to take advantage of the
+grandfather clause.  In fact I do not have a bank account, and I don't think I need one.
+
+The specific rules are in 
+
+https://www.legco.gov.hk/yr2022/english/ord/2022ord015-e.pdf
+
+page A1219.
+
+So the rule is that the Transitional matters apply if the corporation has been provide a VA
+service in HK immediately before 1 June 2023.  The SFC can deny a license if they are not 
+satisfied that the company has been providing a VA service.  However, if the SFC just randomly
+denies applications then it can end up in court with judicial review.
+
+The SFC has stated that an exchange is eligible to get the transitional period if they have
+substantial operations in Hong Kong.  The law gives the SFC some power to decide whether a 
+company is in fact providing a VA service, but if they impose a rule saying "we will say 
+no if you do not have a bank account" then I don't see how this will survive a court challenge.
+
+One thing is that I have been hearing a lot of rumours about what the SFC is planning on doing
+but I get the sense that people providing the information might have a vested interest.  So
+a lot of law and consulting firms are holding seminars on getting a license, and they have a 
+commercial interest in having people pay $$$$$ to them so that they can get a license.
+
+One other rumour that I have heard is that the SFC is planning to give only about eight licenses.
+And if that is the case, I won't get them.  However, I happen to think if the SFC takes that 
+approach they will be in a world of hurt both legally and politically.
+
+
+
+Regulatory notes (20230506)
+---------------------------
 So one thing that is interesting about financial regulation is that it is inherently political
 because you have different and contradictory goals. and different groups that want different 
 things.  So one thing that I suspect is that the main focus of the SFC under Julia Leung would
