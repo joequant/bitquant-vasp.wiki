@@ -1,6 +1,40 @@
 Welcome to the bitquant-vasp wiki!
 
-Regulatory notes (20230506)
+Regulatory notes (20230512)
+---------------------------
+Was at a meeting of a HK industry group talking about virtual assets.  You had two industry groups 
+that talked about the responses to the public consultations on virtual assets.  The audience consisted
+of professional wealth managers, and I was amused that when the moderator asked who in the audience owned
+virtual assets, that I was the only one that was there.  Also I seemed to be the only person in the room
+from a tech and not a finance background and the only person there that was planning to run a VASP.
+
+It was fascinating to hear perspectives on how people in the financial industry see the regulations.  The
+main thing they were interested in was clarity in regulation.  For example, when the SFC or HKMA issues a standard
+saying something like a fund would be considered a virtual asset fund if the assets were principally virtual assets
+they wanted an exact fraction, rather than be left guessing. One of the speakers mentioned that the definition of
+virtual assets was different in the AML legislation than in the HKMA consultation and the definition was rather
+circular.
+
+One thing that made me smile is that one of the speakers said that in their consultation response they mentioned
+at a proposed requirement that deposits of crypto to brokers and banks be made only in fiat might violate Basic Law
+115.  This felt good because it means that invoking the Basic Law was not an extraordinary thing to do in these debates, 
+and it is likely something they will consider without my having to go to court.
+
+What was interesting was what they cared about was different from what I care about.  Because you had professional finance
+people, they were extraordinarily concerned about disclosure to retail clients and rules for listing coins.  Since I don't 
+plan to service retail clients, and I only plan to list a limited number of coins, these rules don't impact me much, and I 
+would be willing to accept whatever limitations the SFC puts in this issue.  Also, the financial group were also interested
+in costs and particularly insurance requirements, and it turns out that I am also interested in cost of compliance.
+
+One big impression that I have is that the SFC is likely to be extraordinarily overwhelmed.  One person mentioned to me that
+the SFC projects that it will take them two years to process all of the licenses.  This makes a big difference.  Because I 
+have an exchange operating on 31 May 2023, I will be able to continue to operate while the SFC figures out what to do.  If
+someone comes to Hong Kong on 2 June 2023, then they will have to apply for a license from scratch and will not be able to 
+operate an exchange until the SFC processes their license which can be a very long time.
+
+
+
+Regulatory notes (20230512)
 ---------------------------
 
 I had someone ask if a bank account in Hong Kong is required in order to take advantage of the
