@@ -1,5 +1,11 @@
 Welcome to the bitquant-vasp wiki!
 
+Regulatory notes (20230512)
+---------------------------
+One thing about the SFC is that I suspect that they are hugely understaffed and will not have the
+people to vet all of the applications that are coming in. At that point they might be tempted to just
+say *NO* except doing massive rejections is almost certainly going to result in massive court cases.
+
 Technical notes (20230512)
 -------------------------
 I was able to upgrade my 1.3.0 installation to 1.4.0.  For the backend and the frontend I just merged
