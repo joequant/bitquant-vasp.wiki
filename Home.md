@@ -1,5 +1,43 @@
 Welcome to the bitquant-vasp wiki!
 
+More regulatory notes (20230512)
+--------------------------------
+One thing that I've noticed is that I often scare the people in suits.  When the regulators see me, they have
+this stereotype of either this crazy bitcoiner or some anti-government nutjob.  The funny thing is that I
+have a lot of sympathy for government bureaucrats and the tough job that they do, and all I want is for them
+to have a dialogue with small players that don't have a ton of money to hire expensive lobbyists and lawyers.
+
+So I've been thinking about what my wish list would be for HK regulators....
+
+1) have a scalable regulatory system.  The thing about crypto is that all of the successful big companies
+started off as successful small companies, and the innovation is just beginning.  The big thing that I 
+would like from the Hong Kong regulators is a set of regulatory rules that make sense for a college student
+with a bright idea working on something in his garage, to a billion dollar company.  The regulatory system
+should be able to scale both up and down.  In fact my exchange is during pretty cool things with people in
+Kenya, Tunisia, and Libya because the interest and blockchain allows for these things.
+
+2) Maintain a holistic view of crypto.  Crypto causes worlds to collide, and in Hong Kong crypto immediately
+causes a collision between the securities world and the world of money transmission.  The thing about HK is
+that it has a fragmentary regulatory system in which the securities regulators deal with securities, the banking
+regulators deal with banking, and the money services people deal with money services.  There is no one super regulator
+as there is in England or Singapore, and that is because like in the US with the CFTC and SEC the world of money
+services is vastly different than the world of securities.  I think it would be bad to have one super-regulator, but
+people have to talk with each other in ways that they didn't before.
+
+3) Realize the limits of government by loophole.  One of the reason Hong Kong has been a success is that it is a
+strong market weak government, which I think has mostly been a good thing.  This means that when the government
+tries to do something intrusive, there is usually a loophole to get around it.  So in my case, I can avoid the
+licensing by just saying that I am not running a business in Hong Kong.  The trouble with that is that if everyone
+in HK is denying that they are running exchanges in Hong Kong then this doesn't do well for HK's reputation.  
+
+If I have to operate in the shadows in order to get something done, then I will.  But at some point this all becomes
+silly and exhausting.
+
+I am willing to operate under reasonable restrictions and in fact I have a lots of ideas on the limits that I want to 
+operate under.  I can be confrontational but I actually would like to be able to have a dialogue with the government
+without getting to the point of tear gas and Molotov cocktails.  At some point what I hope happen is that the regulators
+take a look at what I am doing and then ask themselves why they just shouldn't get out of my way and let me do my thing.
+
 Regulatory notes (20230512)
 ---------------------------
 So one reason I am extremely loud is that I can see the bullets flying past, and I through the grape
