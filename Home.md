@@ -2,6 +2,84 @@ Welcome to the bitquant-vasp wiki!
 
 Regulatory notes (20230512)
 ---------------------------
+So one reason I am extremely loud is that I can see the bullets flying past, and I through the grape
+vine I am hearing about regulatory bullets, and I think I know where they are coming from.
+
+So there have been rumours about the SFC putting in a lot of requirements of licensing, and some of
+these requirements are things that would just kill me as a small business, but I think I figured out
+the source of the rumours and this a lot to do with the fact that I am a small company.  I have to 
+answer only to my wife, and so on June 2nd, I will download the application forms from the SFC and start
+filling them out like I would a drivers license application.
+ou
+However, this won't work for a big company.  Its not as if JPMorgan can decide on May 31, lets apply for
+a license for Hong Kong.  For a big exchange to do this is a big deal, and will take dozens of people and 
+easily cost millions of US dollars.  So a big company just can't go up to the SFC to file an application.
+Also if a big exchange files an application and then withdraws it, it will make the Wall Street Journal and
+this would be a disaster for the SFC.
+
+So big companies go through a "pre-application application."  Right now the SFC is likely talking to the
+big exchanges, trying to get them to go to Hong Kong.  And so the SFC is letting the big exchanges know
+that to get the license they must do X, Y, and Z.  And so this information is being filters down the line
+as the SFC requirements for an exchange.
+
+Now I asked to talk with the SFC back in February. I got a letter saying they would get back to me, but nothing
+since then.  The problem is that I am basically nobody, and given a choice between talking to me for two hours,
+and talking with the legal team of Coinbase or Huobi, I'm pretty low on the totem pole.  The other issue is that
+I was rather confrontational in my approach so they might consider me a crank or a troublemaker.
+
+So what does this mean?  Well it depends.  The requirements that the SFC is putting in kind of make sense of a
+billion dollar exchange, and so if SFC is working through requirements for multibillion dollar exchanges and then 
+they worry about small fry like me later, that is fine.  If they going to create rules that allow for multibillion
+dollar exchanges and then kill my company, we are in for a fight.
+
+One thing that everyone has talked about is transparency and clarity.  The thing is that negotiating with the big
+exchanges and then trying to create rules based on feedback from the exchanges is as far from transparent as you 
+can get.  The other issue is that the SFC and the securities industry in Hong Kong operate with a lot of unwritten
+rules.  It's like the British system where it looks like the King in charge, but really Parliament and the Prime Minister 
+makes the decisions.  The problem with unwritten rules is 1) how is someone from outside going to know what the rules really
+are (answer you pay a lawyer $$$$$$, but this is a problem if you don't have $$$$$).  The second thing is that what
+do you do if the unwritten rules just are broken.  How do you change a rule that doesn't exist?
+
+What would make sense for me is a zero to a billion regulatory system.  If the SFC is issuing regulations for billion
+dollar companies, and in six months is willing to talk to me, we can talk about a sliding scale of regulation where
+we can go from "college student with hot idea but no money" to billion dollar corporation and have a sliding scale
+of regulation that works for mom and pops and multi-billion dollar companies.  I've already asked to talk with the SFC.
+If they are too busy to talk to me now, then I can wait, but if they want to crush me then they are going to regret it.
+
+As far as what I think the SFC agenda is.....  Under Ashley Alder, the SFC  was trying to turn itself into an omnibus
+regulatory agency like the MAS or PCA in the UK.  And so defining virtual asset broadly would put the SFC into an
+ominbus financial regulator.  The other thing is that the SFC and HK government are thinking in terms of the Disney
+model.  You let the Disney Corporation set up Disneyland in Hong Kong, and then they are the anchor companies or a VAet y
+industry.  The trouble is that if you do that then HK will just always be second fiddle rather than the center of the
+action.  In order to turn HK into a virtual asset hub and the science and technology center, you have to attract people,
+and right now no one from the Bitcoin conference in Miami is interested in relocating to HK.
+
+One thing that is important is that I am not doing what I am doing out of ignorance.  I *know* what the unwritten rules
+are, and I know the standing operating process.  I also know that the standing operating procedure won't work.  We had 
+massive riots in Hong Kong before getting hit by COVID.  The system was broken and is broken, and things have got to change.
+The old system just will not work either in Hong Kong or anywhere else.
+
+Part of the reason I am working on OpenCEX is that the software is open source, so you can set up a common platform for 
+small companies, and if the regulators need certification of a system, the code just needs to be audited once.
+
+As far as doing what I am doing out of loopholes.  The trouble with that is that this is tiring and exhausting, and the 
+loopholes are being closed, and gray areas are becoming less gray.  Being able to operate through clever loopholes will 
+only get you so far.  So people have pointed out that I can argue that I am not operating a business in Hong Kong.  Sure,
+if the SFC is willing to put that in writing that would be great, but the most I can do now is to get a letter from a 
+lawyer saying that what I am doing is okay unless the SFC changes its mind.  
+
+And then it is a bit crazy.  I don't want to *pretend* that I am not doing business in Hong Kong. People want transparency
+and clarity but then you have a culture and system that works against that.  I want to shout from
+the rooftops that I *am* doing business in Hong Kong and if you want a  good place to do crypto then come and join me. 
+
+One final, thing people have asked me why I am doing this, and the answer turns out to be personal, but it has to do with
+the principle of least regret.  If I go down this path, and I get crushed, I know what happened, and I know that the situation
+was hopeless and I was destined to lose.  If I go down the safe path, I will always wonder what could have happened, and for
+me for personal reasons, fear of regret or guilt is more powerful than fear of failure and or public humiliation.
+
+
+Regulatory notes (20230512)
+---------------------------
 One thing about the SFC is that I suspect that they are hugely understaffed and will not have the
 people to vet all of the applications that are coming in. At that point they might be tempted to just
 say *NO* except doing massive rejections is almost certainly going to result in massive court cases.
