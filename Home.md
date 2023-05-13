@@ -1,5 +1,26 @@
 Welcome to the bitquant-vasp wiki!
 
+Regulatory notes (20230513)
+---------------------------
+Lots of rumours are flying as 6/1 approaches.  One is that you have a ton of money service operators 
+applying for licenses.  This is kind of odd since you don't need a license for P2P trading, but I think
+that what is happening is that MSO's are using the license as a proxy to be able to trade bitcoin through
+the MSO.  So you legally need a license to trade bitcoin, but if you are an MSO with a license to operate
+an exchange, this gives you a seal of approval, and applying for a license is a low risk way of getting approval
+to do crypto.
+
+At least I think that is what is going on.  One other thing is that the SFC is going to have their hands full
+deciding what is "operating a VA service."  I mean you would think that you have a ton of exchange sprouting up,
+but you don't, and if you hired a team and are just working online does that count?
+
+Something important for me is that as an exchange operator, I am going to apply to be a responsible officer.  
+The thing is that normally I would not qualify to be an RO, because I don't have the proper checkboxes.  However,
+you have companies that are just flying into Hong Kong wanting to set up exchanges, and *they* don't have the 
+proper checkboxes.  So if someone like Justin Sun or CZ or Elon Musk wanted to set up in Hong Kong, I think that SFC has to
+let them have a mechanism in order give them a pass, notwithstanding the fact that they didn't fill out the right paperwork
+or didn't have the right check boxes.
+
+
 More regulatory notes (20230512)
 --------------------------------
 One thing that I've noticed is that I often scare the people in suits.  When the regulators see me, they have
