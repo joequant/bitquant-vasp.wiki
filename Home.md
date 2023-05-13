@@ -2,6 +2,42 @@ Welcome to the bitquant-vasp wiki!
 
 Regulatory notes (20230513)
 ---------------------------
+
+As we get closer to the 6/1 deadline things are getting more intense, and there is a lot of cool stuff
+when it comes to the development of regulation and law.  People often see the law and regulation as dry
+rules to be followed, but looking at this closely you are seeing people with different ideas and different
+objectives doing things with weird and unexpected consequences.  I personally think that it was a major 
+mistake to pass the new regulations in the first place, but now that it is in place, a lot of what I am
+trying to do is damage control and mitigation and trying to make it kind of work.
+
+One problem with Hong Kong regulation is that everyone wants transparency and clarity, but everyone is 
+living in a state of fear so no one (including the regulators) are willing to see very much publically.
+One problem with working in a regulated industry for another company is that you just don't have the freedom
+to say what you think publicly.  If I still worked at a big bank I would get instantly fired if I blogged about
+regulation or talked directly to the regulators without going through official channels.
+
+A system of private conversations and unspoken agreements might work in a small closed community, but the
+trouble is that if you want Hong Kong to engage with the rest of the world (or bridge the gap between main
+street and wall street) people have to have somewhat more public conversations.
+
+So as far as the agenda of the Hong Kong SFC.  One thing that was very clearly in the agenda of the previous
+SFC chair was to turn the SFC into something like a super-regulator like Singapore or the UK.  The problem with
+that approach is that Hong Kong is much too diverse and complicated for that.  One way I compare the SFC to is that
+of a virtual reality holodeck or the Matrix.  If you get off the plane from London or NYC you talk to people that 
+look and talk like regulators in NYC and London.  The same happens if you go to Dubai and Singapore.  That is an illusion
+because once you get out of the virtual reality, you find out that behind the scenes you are in a world that looks 
+absolutely nothing like NYC or London.
+
+So the project of expanding SFC authority to a super regulator will not work, but the effort to do so has got the
+SFC trying to include powers that they always wanted, and a lot of the thinking of the SFC will be to try to harmonize
+the virtual asset world with existing securities practice.  This will not work, not only because the world of securities
+is so different from the world of crypto currencies, but also because the world of global securities collides with the world
+of local retail brokers and the money services world of Chungking Mansions and Worldwide House.
+
+
+
+Regulatory notes (20230513)
+---------------------------
 Lots of rumours are flying as 6/1 approaches.  One is that you have a ton of money service operators 
 applying for licenses.  This is kind of odd since you don't need a license for P2P trading, but I think
 that what is happening is that MSO's are using the license as a proxy to be able to trade bitcoin through
