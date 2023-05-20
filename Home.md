@@ -1,5 +1,15 @@
 Welcome to the bitquant-vasp wiki!
 
+Technical notes (20230520)
+--------------------------
+I have started working on developing a connector to OpenCEX with hummingbot
+
+https://github.com/joequant/hummingbot/tree/dev/opencex
+
+Right now I've set up a REST connector to get balances, but I am trying to 
+figure out how to get trade and order information.
+
+
 Regulatory notes (20230513)
 ---------------------------
 
