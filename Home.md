@@ -1,5 +1,12 @@
 Welcome to the bitquant-vasp wiki!
 
+Technical notes (20230521)
+--------------------------
+Been busy with corporate setup.  But I tried to put up a test server so that
+I can do more experimental things.  It turns out that the install stalled and
+the reason was that caddy couldn't run because I had an nginx running.
+
+
 Technical notes (20230520)
 --------------------------
 I have started working on developing a connector to OpenCEX with hummingbot
