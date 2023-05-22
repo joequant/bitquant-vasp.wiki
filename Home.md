@@ -1,4 +1,51 @@
-Welcome to the bitquant-vasp wiki!
+Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
+
+Regulatory notes (20230522)
+---------------------------
+Just got off the phone from the SFC at 17:00.  A lot of the talk was them quoting the legislation (which turns out to be unnecessary since I 
+already know it), and then them telling me that it is up to me to decide what to do.
+
+One thing is that I do not know the name of the staffer who talked to me, and it really does not matter.  One thing that I try to be is to be extremely polite to call center employees and low level staffers.  The person talking on the phone is probably someone low level that has no policy power, and is basically reading from a script.  One thing she asked me is whether our business does have custody of client funds, and I stated that it did.  
+
+So they told me that the forms for new licenses will be available soon, and that the license application contains a list of questions that they will have for license applicants.  I was originally planning to send them a letter this week, but I think I will hold off until the forms appear on their web site and then fill out the application and answer their questions first.  I asked when the results of the public consultation will be out, and they paused and said tried to say that she couldn't tell me and I got her off the hook by saying if she couldn't tell me then not to worry.  However, this is one of those things by which even if someone says "no comment" the why that they say it gives information.
+
+One thing about talking with Hong Kong bureaucrats, is that they will never ask or suggest what you should do.  So if I ask "should we do 
+X?" The answer is "you can do what you want."  This is because the HK bureaucrats don't want to be on the record as advising you what to do. So the conversation went like:
+
+Q: Should we wait until the forms come out to put in our submission?
+
+A: You should do what you want.
+
+Q: O.K.  We would like to wait until the forms come out in order to put in our submission.  Do you see a problem with doing that?
+
+A: It is up to you what to do.....
+
+(The alternative answer is "It is up to you what to do, but......")
+
+HK bureaucrats cannot ask or recommend a course of action, so often there is this long conversation while you and then work through
+to get to a solution.  Also there is an unspoken rule that I have to mention what to do, because if they suggest something I can go
+"but they told me to do X."  This leads to this really weird situation and hilarious situation in HK in which the SFC tells the businesses that they should figure out what to do, but the businesses don't dare do anything because they are worried that it will get them in trouble, and part of why I am useful is that I end up just doing stuff.
+
+One thing about HK bureaucrats is that they will never say anything off script.  But this makes personal contacts and face to face meetings super-important, because it is not what they say, but how they say it.  This is also why HK bureaucrats like to avoid face-to-face meetings or even telephone discussions since letters can be written with more emotional control.
+
+The conversation actually saves me a lot of time, since I can work this week on getting Hummingbot ready rather than to finish the draft of my letter.  I mentioned to the the staffer that I would like to save both of us time, and it would make more sense for me to hold off on sending the letter since it would make no sense for me to answer questions in a format that would make sense for them.
+
+I mentioned to them that the two issues that I am likely to have are minimum capital requirements and expensive professional services, and explained about our business model.  She tried to see if I was exempt from the requirements, but I explained that since we have client funds we are subject to the ordinance, and that we need to have a discussion of our business model in the course of the licensing process.
+
+One thing that she did mention is that licensing is going to be decided on a "case-by-case" basis.  Also the fact that the SFC will be putting out forms in its website, and the fact that those forms will have information with specific questions that the SFC wants answered is highly useful information.  Just seeing what information the SFC wants is going to be extremely useful in figuring out what their attitude is.  The other thing is that I write to them now, I end up going shotgun with just blasting them with irrelevant information, whereas it may be that they will ask focused questions.
+
+Also, the fact that the staffer started by explaining to me the basics of the law is important because it means that the SFC is expecting to deal with a lot of people that do not know the basics of the law.  The other thing is that when the staffer called me, she started the conversation in Cantonese but switched to English.  Also the fact that the call happened at about 5 p.m. is important since I suspect that that what happened was that they had a list of people to call.  It is also significant that she read my initial licensing inquiry in February, and asked about the specific business model but ignored the constitutional and legal arguments.  This tells me that they are overstaffed, and that they probably called me as part of a list of people to call, and not as a specific response.  The person also sounded young, and so that tells me that I am talking with the junior person with a list of people to call, and it seemed like she was reading from a script.
+
+Also I didn't ask for and didn't get the name of the staff that called me (since it really didn't matter), but we worked out that if I have any further questions or comments that we send our comments to the fintech contact point.  One reason I want to go through channels is that it helps to see things from the other side.  For the bureaucrat they are looking at a huge stack of applications of which mine is only one.  If I suspect you have fifty applications with the same issue, then it saves them time to look at everything in context to come up with a solution.  It also makes the policy process more fair.  So the SFC can't put in special favors for me but if it turns out that fifty applications have the same issue, then they can adjust their guidelines.
+
+The call ended with me being positive, saying that we all are working to protect the consumer and help the advance the industry, and that I would like to praise them on their efforts to protect the consumer and look forward to dialogue on our application.  It is really important here to separate the policy from the person, and so I need to control my emotions and remember that as much as I think the policies are crazy, that its not the fault of the person who I am talking to who is just a cog in a giant machine. But they are human, and just being nice to them helps.
+
+In fact one of the problems with HK politics is that the SFC really listens to people.  The issue is not that the SFC doesn't listen, but who they listen to.  My worry is that in having discussions with large banks and big exchanges, the SFC becomes overly influenced by them and then they will convince the SFC to introduce rules that kill small exchanges and small business.  Every wonder why Hong Kong doesn't have food trucks?  Real estate developers, and it was hilarious what political complications happened when the government tried to allow for food trucks a few years back.  Hong Kong has one genuine food truck and that is Mr. Softee Ice Cream.
+
+In some ways, I see myself as a vendor selling roasted chesnuts near the MTR, only instead of pitching roast chesnuts, I am selling crypto currencies.  Also I have a lot of experience with lobbyists and consultants.  I once worked for a huge bank, and I saw how a well oiled lobbying machine works.  So we had a lot of highly paid lobbyists, lawyers, and consultants working for the bank, and for the most part it was a good thing for me since it helped me get my paycheck.  But I am on the outside now, and since I am now a nobody, I want to work with other nobodies to change the world.
+
+And this is why I got into bitcoin in the first place.
+
 
 Technical notes (20230521)
 --------------------------
