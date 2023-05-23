@@ -2,6 +2,26 @@ Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
 Regulatory notes (20230522)
 ---------------------------
+Big day today.  SFC came out with its public consultation response.  (My company is under Bitquant Digital Services)
+
+https://apps.sfc.hk/edistributionWeb/gateway/EN/consultation/response?refNo=23CP1
+
+and here is a summary of the conclusions....
+
+https://apps.sfc.hk/edistributionWeb/api/consultation/conclusion?lang=EN&refNo=23CP1
+
+So I was going over the 400 pages of legal text, trying to figure out how I would do a external assessor report, and
+then adding up the dollar signs for all of the accountants and people that I would have to hire.  And then I kicked
+myself because I remembered the SFC regulatory sandbox
+
+https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/SFC-Regulatory-Sandbox
+
+And that turns out to be absolutely perfect for what I am doing.  The thing is that I spent months trying to make
+this work, when I suddenly remembered the Sandbox from 2017. I just kicked myself for not connecting the fintech
+sandbox with virtual asset licensing, but as far as I know, no one else made the connection either.
+
+Regulatory notes (20230522)
+---------------------------
 Just got off the phone from the SFC at 17:00.  A lot of the talk was them quoting the legislation (which turns out to be unnecessary since I 
 already know it), and then them telling me that it is up to me to decide what to do.
 
