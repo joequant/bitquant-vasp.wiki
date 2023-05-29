@@ -1,5 +1,14 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
+Technical notes (20230529)
+--------------------------
+Been busy with the VASP license application at http://wings.sfc.hk/  
+
+But figured out how to get multiple names in the system.  You have to modify the docker-compose.yml file to 
+add addition names to the caddy property of the frontend and then modify backend/exchange/settings/common.py
+to allow that to respond to other addresses.  Will try to figure out how to package that.
+
+
 Regulatory notes (20230522)
 ---------------------------
 Big day today.  SFC came out with its public consultation response.  (My company is under Bitquant Digital Services)
