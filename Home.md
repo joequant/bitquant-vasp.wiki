@@ -2,6 +2,36 @@ Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
 Regulatory notes(20230602)
 --------------------------
+One thing about Hong Kong is that is exists where different cultures meet and make deals, and two of the
+cultures are the world of investment banking (i.e. the Central crowd) and the world of money services
+(i.e. the Chungking Mansions) crowd.
+
+I used to work at Chater House in Central and right next door is Worldwide House.  One is the world of 
+oak-panel conference rooms and board rooms and the next is one that looks like a scene from Bladerunner.
+It turns out that Worldwide House is a major financial center in Hong Kong.  The thing is that the
+Philippines like everyone else buys massive amounts of Chinese goods.  At the same time you have Filipino
+maids that want to send money back home.  The Philippines pays in Pesos and the manufacturer wants US/HK 
+dollars, whereas the maids have HK dollars and want Filipino Pesos.  This is where the switch happens.
+
+But you have a big difference is signalling.  The big banks want their high net worth individuals to feel
+as if the bank has money so the big bank have rooms and setups that say "we have money" and so if you go
+up to Chater for a business deal, you get taken up to the top floor which has pretty good view of the HK skyline
+and really nice conference rooms.  By contrast the stuff in Chungking Mansions and Worldwide House look like
+dumps  The reason for this is that MSO's make super then margins.  There is zero brand loyalty and if the shop
+next door offers slightly better rates, then you end up with that shop.  The other thing is that if you end up
+in Hong Kong and you just want to visit a big bank, reception and security will stop you at the ground floor.  
+On the other hand, if you want to change money at the currency shops in CK Mansion or Worldwide House, you just
+show up.  The cool thing is that if you should up at one of these shops with an extraordinarily large amount
+of money that you want to change, they will pull you into a back room, do the required AML/KYC and do the deal.
+
+But one thing that happens in Hong Kong is that you have two groups of people and they are regulated by different
+agencies.  The guys in Central are regulated by the SFC, whereas the money shops are regulated by Customs and Excise.
+These two groups have vastly different cultures.  For example, if you run a currency shop, then from time to time
+C&E will show up with uniformed cops to do a surprise spot check of your shop and this is routine, whereas people
+in uniforms normally don't show up on the trading floor of a big bank.
+
+Regulatory notes(20230602)
+--------------------------
 So we went past the big day and nothing big happened.  Where I am now is in the middle of filing documents
 with the SFC for my application and I hope to be able to complete that this weekend.
 
