@@ -1,5 +1,38 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
+Regulatory notes(20230602)
+--------------------------
+So we went past the big day and nothing big happened.  Where I am now is in the middle of filing documents
+with the SFC for my application and I hope to be able to complete that this weekend.
+
+One thing that might be important but I hope won't be is whether or not I've filed a complete application.
+The standard practice of the SFC is that you negotiate the application before you file a complete application.
+One reason for this is that HK bureaucrats are measured on how quickly they process applications and how 
+many applications are pending, and delaying the time at which you file the application makes their numbers
+look good.
+
+The issue is that the SFC has said that they want a phase one external assessor report done before the application
+is filed.  However, I don't think that the SFC has the legal authority to decide what is a complete application.  
+The law says that you are considered only to have filed an application if the SFC provides written notice that an
+application has been received.  In fact, I think this is something of a compromise and it actually works in my 
+favor because one thing that HK bureaucrats will do is to push out a deadline by arguing that your application is
+not complete.  However, in this case, if they send you a notice saying that your application in incomplete, you
+win because it means that they received an application.
+
+The reason this matters is that once the application is received in the first nine months, you get to do whatever 
+you want passed the first year for as long as the SFC needs to process the application.  Also once the first year
+passes, the SFC loses the ability to invalidate your application on the grounds that you weren't operating before
+6/1 and so if they bin your application it is only after they have rejected it.
+
+But if the SFC is reasonable this won't matter because six months from now, I should have the functional equivalent
+of a phase one EAR report, and it will be mostly public and open source so that other people can copy it.  The only
+reason this would matter is if I end up with a confrontational situation with the SFC in which someone there just does
+not like me and does not want to issue me a license for unreasonable reasons.  Hong Kong is a small place, and I have
+ruffled a few feathers.  The thing that could make life difficult for me is if it turns out that someone that the SFC
+listens to convinces them that somehow I am a "bad guy" and at that point they want to crush me.  I'm trying to avoid
+that situation, but then I need to be prepared for whatever happens.
+
+
 Technical notes (20230529)
 --------------------------
 Been busy with the VASP license application at http://wings.sfc.hk/  
