@@ -1,5 +1,14 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
+Regulatory notes (20230603)
+---------------------------
+Lots of good stuff here
+
+https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Regulatory-requirements/FAQs-on-licensing-related-matters
+
+So this is really useful for communicating to bureaucrats because when I apply I have some points that I 
+can specifically refer to.
+
 Regulatory notes(20230602)
 --------------------------
 One thing about Hong Kong is that is exists where different cultures meet and make deals, and two of the
