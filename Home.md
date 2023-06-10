@@ -1,5 +1,27 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
+Regulatory notes (20230610)
+---------------------------
+So been busy with my application to the SFC.
+
+This is not a normal application.  So what I would like and what I think the SFC would like is to have 
+something like a drivers license.  You fill out the forms, you go to the Motor Vehicles Department, you 
+take a test.  The trouble is that we aren't doing a drivers license.  We are doing a license for building
+flying saucers, and so there is this isn't a standard licensing exercise.
+
+So the SFC wants me to submit an absolute ton of documentation.  In fact most of what they want seems pretty
+reasonable.  The trouble is that it cost them nothing to as one more question, whereas for me I have to go
+through a lot of trouble to come up with answers.  So the thing that I am trying to do as quickly as I can
+is to submit to the SFC a license application that is going to be missing a lot of stuff.  The reason I want
+to do it is that I want to get rid of the show stoppers.  If it turns out that the SFC absolutely requires that
+I have 5 million HKD to run an exchange and this is non-negotiable, then it is going to be a waste of my time to
+finish up a Phase 1 EAR report.  So what I am trying to do is to ask quickly as possible get some indication from
+the SFC that there are no show-stoppers.  
+
+The good news is that the questions that the SFC have asked in Questionaire one seem reasonable, and I can cross reference 
+each of those questions with an answer for the phase one EAR report.
+
+
 Regulatory notes (20230603)
 ---------------------------
 Lots of good stuff here
