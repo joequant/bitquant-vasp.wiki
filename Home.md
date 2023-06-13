@@ -28,6 +28,13 @@ is to put together a manual for how to run a crypto-exchange with OpenCEX.  The 
 the SFC really does not have strong opinions about what needs to be done, but they just want to understand
 how things work.
 
+One thing that I like about HK is that its kind of a small place and you can meet the regulators.  It's also
+a chance for law firms to do some marketing.  They serve a short lunch and you hear a talk sponsored by the
+law firm and a big consulting firm about regulations.  Now if you happen to be interested in this topic, there
+is a pretty good chance that you will need legal services, and consulting services.  These lunchtime events are
+also for lawyers and other professionals to get CPT credit (and I will need five hours to qualify for becoming
+a responsible officer()
+
 
 Regulatory notes (20230610)
 ---------------------------
