@@ -1,5 +1,34 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
 
+Regulatory notes (20230613)
+---------------------------
+Went to a talk by Elizabeth Wong of the SFC and a big consulting firm today.  It turns out that I
+can get CPT credit for this and I will need some extra CPT in order to become a responsible officer.
+
+Ms. Wong went through the law, and one thing that I have found is that when SFC people talk, they 
+always just go through and explain the law and the rules, and don't comment much about them.  One
+interesting that she mentioned was that under the SFO, the SFC does not have authority to regulate
+VA order routing.  Which means that if I set up an exchange in Singapore, and then just forward
+my HK order to SG, the SFC can't do anything about that.  The other point she made is that the SFC
+does not regulate virtual asset products.  They only regulate what you can do with them through
+intermediaries.  Also SFC main focus is consumer protection.  This matters because if you are regulated
+outside of HK, the SFC considers you unregulated.  Also SFC says that they are trying to get the
+other regulators to focus on consumer protection.
+
+Something that occurred to me is that there is a gap in the way HK works.  The SFC does not like telling
+people what to do.  So the SFC sets standards and tell you when you have done something wrong, but they
+won't tell you what to do.  The way that I always describe things is that the SFC see themselves as 
+football referees.  They will blow the whistle, when you have messed, but they aren't going to tell you 
+want you should do.  This is why they want external assessors for the licenses, but the trouble with
+external assessors is that they are looking at things from an audit point of view.  They won't tell you 
+how to set up an exchange.
+
+The connnection here is that I think that a lot of the work that I will be doing over the next few months
+is to put together a manual for how to run a crypto-exchange with OpenCEX.  The impression that I have is that
+the SFC really does not have strong opinions about what needs to be done, but they just want to understand
+how things work.
+
+
 Regulatory notes (20230610)
 ---------------------------
 So been busy with my application to the SFC.
