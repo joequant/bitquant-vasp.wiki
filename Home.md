@@ -1,4 +1,30 @@
-Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk.
+Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
+
+Regulatory notes (20206020)
+---------------------------
+Listened to the talk by Elizabeth Wong from fintech and licensing.  Some of the more important points:
+
+* SFC does not have the authority to regulate OTC and also does not regulate virtual assets themselves.  When
+asked when she thought that OTC would be regulated, her response was "not for a long time" and part of the
+issue is that they don't know how to regulate OTC.
+* She thought that securities/non-securities exchanges should/would be regulated in the same way.  That is 
+why she was insistent on a joint license so that once an exchange is licensed to offer non-security tokens
+they can go ahead and offer security tokens
+* One interesting thing is that she said that the SFC was very interested in issues of custody and so they
+were not likely to allow exchanges to outsource their wallet holdings
+* We didn't get a box lunch, but as usual the Bloomberg snack bar was interesting.  I think that the Bloomberg
+snack bar had gotten a bit more exotic since someone there decided to stock it with stuff that was somewhat
+healthier and there are more munchies from Asia.
+
+The thing that I was worried about was that the EAR1 process was going to turn into a gatekeeping process
+by which small companies would be pushed out by the big boys.  The thing is that I am pretty sure now that
+this is not the intention of the SFC.
+
+One good thing about the EAR1 report is that it is going to be a *design* report and not an actual 
+implementation.  So part of the report is going to be me describing how things *should* work even if
+it does not work that way.
+
+
 
 Regulatory notes (20230613)
 ---------------------------
