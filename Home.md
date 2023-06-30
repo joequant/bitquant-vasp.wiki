@@ -1,5 +1,11 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20230629)
+--------------------------
+It's been pretty quiet because I am busy filling out the forms.  There is a small telegram group on 
+https://t.me/hkvaspsmestandards where we are discussion these things, and I have been busy meeting
+people to put everything together.
+
 Regulatory notes (20206020)
 ---------------------------
 Listened to the talk by Elizabeth Wong from fintech and licensing.  Some of the more important points:
