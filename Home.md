@@ -1,5 +1,18 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20230708)
+---------------------------
+Crunching away at the VASP EAR1 report.  Also Law Commission came up with a report on digital assets.
+I think they are totally off the mark as for as the answers, but they are asking the right questions.
+The big thing I think they are getting wrong is this fixation on "digital assets" as a "new type of
+property."  In fact, the trouble with that sort of thinking is that you can create a bitcoin wallet
+out of paper.  So there is nothing "digital" about this.
+
+Personally, I think they are better off if they classify assets as a "different type of possession."
+
+https://www.lawcom.gov.uk/project/digital-assets/
+
+
 Regulatory notes (20230629)
 --------------------------
 It's been pretty quiet because I am busy filling out the forms.  There is a small telegram group on 
