@@ -7,10 +7,15 @@ at https://osl.com/en/ and https://www.hashkey.com/en-US/.  One good thing about
 is that it is rule based so if the SFC lets exchange A do or not do something, the same rule applies to 
 all exchanges.  HashKey hasn't changed their site to accept retail customers but OSL has.
 
+The thing is that OSL and HashKey already had securities licenses with SFC, and so the fact that it took
+the SFC about two months to approve the licenses gives a good baseline for how long it takes to approve
+a license, when everyone already has the documentation.
+
 Some notes:
 
 * HashKey offers stablecoin (USDT) and trading pairs against (USDC).  Interestingly neither of the exchanges
 offers trading pairs against HKD, and the fiat trades are against USD.
+* The fact that both exchanges are quoting against USD and not HKD suggests that both exchanges are focused on Central and not TST
 * OSL is offering their own internal token BCAP
 * One thing that exchanges have been accused of is putting in wash trades in order to pump up business.  Something that is pretty clear from both HashKey and OSL (and just knowing the SFC) is that exchanges will not be able to do wash trades, and so the orders and liquidity in the system are real.
 * There is nothing immediately obvious that won't allow an OpenCEX exchange to work.  There are going to be a lot of "little things" that will require fixing on OpenCEX (such as mandatory 2FA).
