@@ -1,5 +1,20 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20230804)
+---------------------------
+The SFC issued their first two licenses against HashKey and OSL.  And you can sign up for the exchanges
+at https://osl.com/en/ and https://www.hashkey.com/en-US/.  One good thing about the HK regulatory system
+is that it is rule based so if the SFC lets exchange A do or not do something, the same rule applies to 
+all exchanges.  HashKey hasn't changed their site to accept retail customers but OSL has.
+
+Some notes:
+
+* HashKey offers stablecoin (USDT) and trading pairs against (USDC).  Interestingly neither of the exchanges
+offers trading pairs against HKD, and the fiat trades are against USD.
+* OSL is offering their own internal token BCAP
+* One thing that exchanges have been accused of is putting in wash trades in order to pump up business.  Something that is pretty clear from both HashKey and OSL (and just knowing the SFC) is that exchanges will not be able to do wash trades, and so the orders and liquidity in the system are real.
+* There is nothing immediately obvious that won't allow an OpenCEX exchange to work.  There are going to be a lot of "little things" that will require fixing on OpenCEX (such as mandatory 2FA).
+
 Regulatory notes (20230708)
 ---------------------------
 Crunching away at the VASP EAR1 report.  Also Law Commission came up with a report on digital assets.
