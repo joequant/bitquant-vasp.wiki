@@ -18,7 +18,28 @@ offers trading pairs against HKD, and the fiat trades are against USD.
 * The fact that both exchanges are quoting against USD and not HKD suggests that both exchanges are focused on Central and not TST
 * OSL is offering their own internal token BCAP
 * One thing that exchanges have been accused of is putting in wash trades in order to pump up business.  Something that is pretty clear from both HashKey and OSL (and just knowing the SFC) is that exchanges will not be able to do wash trades, and so the orders and liquidity in the system are real.
-* There is nothing immediately obvious that won't allow an OpenCEX exchange to work.  There are going to be a lot of "little things" that will require fixing on OpenCEX (such as mandatory 2FA).
+
+* There is nothing immediately obvious that won't allow an OpenCEX exchange to work.  There are going to be a lot of "little things" that will require fixing on OpenCEX.  These will include
+** mandatory 2FA
+** some work on the KYC process screens
+** can't use the pricing bot.  I think the SFC will allow the exchange to post a reference price, but they can't make it look like an actual trade
+
+* The big backend stuff is going to be governance and technology.  On the backend side what I think the SFC will want are
+** staff separation for roles
+** probably more regression and penetration testing and a larger test suite
+** written procedures for things like backups, system outages, and wallet management
+
+One thing that I've been writing on the github is "how to configure OpenCEX to be SFC compliant".  Also this goes to where I see the HK market going.  The two local exchanges OSL and HashKey are basically backed by two different tycoons, and I think that every tycoon, brokerage, and money services operator in Hong Kong is going to want his own exchange where they can get liquidity for their own purposes.  What that creates is a system in which rather than having one big exchange, you have hundreds of small exchanges.  The trouble with a lot of small exchanges is that you don't have economies of scales when it comes to things like technology.  Which is where open source comes in.....
+
+One thing about the Hong Kong regulators is that they absolutely to do anything new.  The SFC wants to do things exactly the way that they have always done.  This creates conflict with the culture of cryptocurrency, but it also means that you have stability.  It has taken *years* to come up with crypto rules, and one thing about Hong Kong is that you know that the rules won't change overnight.  This is bad, but it is also good in that the SFC is stable.
+
+But the thing about cryptocurrency is that it forces people to be innovative even if they don't want to be.  In the case of the SFC, their reaction is "we don't want to do anything new" but you then have to ask "which is the old thing you want to do?".  The SFC can regulate cryptoexchanges as if it were the HKEX, or they could regulate it using brokerage rules (type 1), or automated trading system rules (type 7), fund or advisor rules (type 4 or type 9).  These different sets of regulations are very, very different, and my preference is for the SFC to regulate exchanges as if there were securities brokerages (i,e, type 1) because there are a lot of small securities brokerages in Hong Kong.
+
+And then you have other systems.  HK has a very decentralized regulatory system so unlike Singapore and Dubai there isn't a single regulator.  This is good it limits the amount of stuff that the government can do, and it means that they have to figure out how the crypto securities world fits into the crypto money changing world.
+
+
+
+
 
 Regulatory notes (20230708)
 ---------------------------
