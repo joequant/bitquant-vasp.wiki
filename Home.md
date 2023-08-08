@@ -1,5 +1,13 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20230808)
+---------------------------
+
+It appears I was mistaken and the SFC has not actually issued any new licenses for HashKey and OSL, but
+they merely upgraded their existing licenses so that they can offer services to retail.
+
+https://www.scmp.com/tech/policy/article/3230298/crypto-firms-are-making-false-claims-about-hong-kong-licence-applications-and-investors-should?module=more_top_stories_hk&pgtype=homepage
+
 Regulatory notes (20230804)
 ---------------------------
 The SFC issued their first two licenses against HashKey and OSL.  And you can sign up for the exchanges
