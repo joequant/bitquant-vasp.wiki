@@ -1,4 +1,77 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
+Regulatory notes (20230808)
+---------------------------
+
+https://www.sfc.hk/en/News-and-announcements/Policy-statements-and-announcements/Virtual-asset-trading-platforms-engaging-in-improper-practices
+
+Also some notes from a seminar.....
+
+numbers of applicants: 150 inquires to SFC.  60 inquires about insurance products. types of companies top 20 global companies expanding into HK.  Traditional financial services companies and payment companies.  A number of startups.  Some mainland companies (some SOEs)
+
+This is the number of inquires about insurance
+
+How many expected licenses in first year?  A: regualtor wasn't sure that they could regulate trading platforms.  This is going to get complicated.  Regulator complex/technical/cybersecurity.  Hard to predict.
+
+SFC will only give the license if the people have the necessary knowledge and experience.  Process is not a standard proces
+
+People in Mainland China are showing up with receipts saying they have applied.  A lot of people are consulting saying they can help you get a license but they really cant.  Be careful who you choose your partners.  How much will it cost?  How long will it take?  It depends and how sophisticated the exchange is.
+
+This requires EAR1, law firms cannot help since these are technical issues.
+
+Why license?  If you can do reverse solitication.
+
+Counterparty risk.  People were freaked out that FTX collpased after 48 hours.
+
+SFC is using the term guard rail.  In order to make crypto another asset class, we need regulation.
+
+Why is licensed exchange better from the investor viewpoint?
+
+SFC saying that when they look at an asset they will look at the underlying asset.
+
+Derivatives have not been included in this series of consulation.  Need to do it for the future. because derivatives can transfer risk.
+
+SFC is really engaging in this area, trying to regulate the entire marketplace.  
+
+Insurance guy says some people may be a problem with 2 percent hot wallet ratio.  Singapore just changed to 10 percent.
+
+Insurer says they were able to give insurance to 25 percent of applicants.
+
+main steps:
+need to produce policy and procedures document
+fill out questionaire
+submit external assessor report
+this takes time - six months (one team)
+
+three months to go through application to accept the application
+Then rounds of applications. - most important area is custody, KYC/AML, demo
+invited for presentation and demo - 
+Very concerned about cybersecurity - if hacker hacks tradfi, if it hacks exchange they can get money
+then get approval in principle - (avoid chicken and egg)
+then independent assessement report stage two
+
+What are the mistakes - (insurer) custodian technology
+
+Dos and donts
+need to be aware of what the process takes - 
+not helpful if documents are different across different versions
+make sure you answer the question.
+choose the right partners
+
+Lessons learned
+
+Lots of requirements.  Are you determined for this, because you will get frustrated.
+
+If you are determined you will get the license.
+
+Bank accounts
+
+Talk run for 15 minutes
+How many times of tokens can be listed on an exchange?  3 or 4 or 100.  Need to fulfil listing requirements.  Tokens for retail investors.
+
+Custody
+Other places (Canada) require third party custodians. HK is the reverse
+
+
 
 Regulatory notes (20230808)
 ---------------------------
