@@ -1,4 +1,12 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
+
+Regulatory notes (20230919)
+---------------------------
+Been busy with the application.  But the big news is that the SFC and the Hong Kong Police have shut down JP-EX.  JP-EX looks like your classic ponzi scam.  The trouble with securities exchanges is that you end up holding a ton of cash, and if you take the cash and hire influencers then you get more cash.
+
+The thing that caused this to fall apart was that the SFC formally and publically called out JPEX.  Once that happened all of the depositors pulled out their cash (or tried to).  At that point everything feel apart and they called the cops.  At last count, six people have gotten arrested.
+
+
 Regulatory notes (20230808)
 ---------------------------
 
