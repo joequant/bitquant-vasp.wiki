@@ -1,5 +1,19 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20230926)
+---------------------------
+So things get messy in HK.  The SFC has issued a list of all of the applicants for a VASP license, and there are only four local companies, HKVAX, BGE, Victory, HK Bitex.  This list is embarassing because it doesn't include any big names and people are wondering what happened to Huobi and Okex.  Okex says that they will submit application in late October.  No official word from Huobi.
+
+https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/945119/jpex-10%E9%96%93%E5%85%AC%E5%8F%B8%E5%A4%9A%E6%9C%88%E5%89%8D%E7%A8%B1%E8%A8%88%E5%8A%83%E6%88%96%E6%BA%96%E5%82%99%E7%94%B3%E8%AB%8B%E7%89%8C%E7%85%A7-%E6%9C%AA%E5%85%A5%E8%AD%89%E7%9B%A3%E7%94%B3%E8%AB%8B%E5%90%8D%E5%96%AE?utm_source=01appshare&utm_medium=referral
+
+So the thing about the SFC is that they have some weird processes.  When you submit an application, the SFC does not consider you to have applied for the license.  There is usually a two to three month period by which they negotiate with you about the contents of the application, and they may ask you to "voluntarily withdraw" and resubmit, and since you want to be nice to them you work with the SFC to get the licensing contents up to speed.
+
+One reason this matters is that under the VASP law, once you have submitted the application, then you will be able to operate for as long as the SFC decides whether to accept or reject your license.  So the SFC has an incentive not to consider your license submitted since the licensing system kicks in.  However, it is unclear to me what happens if someone wants to challenge this.
+
+The reason the SFC is this way has to do with British securities regulation.  Until the 1980s, there was no formal government regulation of UK securities and everything was done via self-regulating private organizations.  The SFC is technically not a government agency like the SEC but has some aspects of a trade group like the HK Bar Association or Law Society.  So there is some level of semi-cooperation between SFC and local companies.  The trouble is that if you have someone that is completely outside of the club or does not understand club rules, things get messy and confusing.
+
+
+
 Regulatory notes (20230919)
 ---------------------------
 Been busy with the application.  But the big news is that the SFC and the Hong Kong Police have shut down JP-EX.  JP-EX looks like your classic ponzi scam.  The trouble with securities exchanges is that you end up holding a ton of cash, and if you take the cash and hire influencers then you get more cash.
