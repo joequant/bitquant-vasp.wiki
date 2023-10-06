@@ -1,5 +1,12 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20231002)
+---------------------------
+Bad news.  I got off the phone with the SFC and it was obvious that we are not getting a VASP license.  It would probably be better if I wait a few days before commenting more, because I don't want to get too emotional.  This was an possible outcome and I am more disappointed than upset.
+
+The good news is that there are still a lot of things happening in HK.  The whole point of this exercise was to find out what the attitude of the SFC was, and while they mean well, they want things done in a highly bureaucratic way, which is kind of incompatible with the way that virtual assets work.
+
+
 Regulatory notes (20230926)
 ---------------------------
 So things get messy in HK.  The SFC has issued a list of all of the applicants for a VASP license, and there are only four local companies, HKVAX, BGE, Victory, HK Bitex.  This list is embarassing because it doesn't include any big names and people are wondering what happened to Huobi and Okex.  Okex says that they will submit application in late October.  No official word from Huobi.
