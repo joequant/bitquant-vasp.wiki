@@ -1,6 +1,6 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
-Regulatory notes (20231002)
+Regulatory notes (20231006)
 ---------------------------
 Bad news.  I got off the phone with the SFC and it was obvious that we are not getting a VASP license.  It would probably be better if I wait a few days before commenting more, because I don't want to get too emotional.  This was an possible outcome and I am more disappointed than upset.
 
