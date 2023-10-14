@@ -2,6 +2,15 @@ Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
 Regulatory notes (20231014)
 ---------------------------
+
+Also filed a letter to IOSCO - https://github.com/joequant/bitquant-vasp/blob/main/filings/iosco-20231014.docx
+
+One thing that I want to make clear is that I am not against regulation.  I am against licensing, those are two different things.  The other big problem is perception.  In fact, HK regulation is quite good because most things are unregulated (specifically OTC and P2P).  The trouble is that because the HK government has made VASP licensing the centre of its promotion efforts this is causing pretty bad results.
+
+Right now the big areas of DeFi developed are real world assets and decentralized derivatives.  These are in fact unregulated in HK but the thing that crypto companies want is the knowledge that these assets will stay deregulated. 
+
+Regulatory notes (20231014)
+---------------------------
 Here is an article in the SCMP that quoted me
 
 https://www.scmp.com/tech/policy/article/3237817/hong-kongs-crypto-hub-dream-mired-high-costs-other-barriers-one-year-jpex-one-stumbling-block
