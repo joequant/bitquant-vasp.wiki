@@ -1,5 +1,26 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20231014)
+---------------------------
+Here is an article in the SCMP that quoted me
+
+https://www.scmp.com/tech/policy/article/3237817/hong-kongs-crypto-hub-dream-mired-high-costs-other-barriers-one-year-jpex-one-stumbling-block
+
+So let me tell you want I think that the virtual licensing thing is turning out to be a total failure.  Basically there were four groups of people in favor of licensing...
+
+Rent estate investors - Most of the investors in Hong Kong come from the real estate background and think in terms of "rent".  So the government gives you a piece of paper that says you own some land and you can build a building.  Once you build the building, you can then rent out the building and make $$$$.  One thing about real estate is that the technology is pretty standard.  If you are a real estate mogul, you find a construction company, pay them X, and they will build a building for and you don't have to worry about the details of how the construction takes place.  So most *local* investors in Hong Kong exchanges come with a real estate mind set.  I pay money, get the license, build the building and profit.  The trouble is that high tech just does not work this way, and once anyone that has experience running a tech company looks at the Hong Kong VC market, they run away.
+
+Professional services - There is an entire industry of middlemen and consultants in Hong Kong that make their money shuffling papers.  When you have massive amounts of cash money through the system then you have a lot of lawyers, accountants, and consultants, wanting to make $$$$ charging you a ton of money shuffling papers.  One thing about professional services is that they don't want to make the rules easy.  So if you have to file $$$$ to move papers, this is great for the lawyers.  When you had massive amounts of cash moving through Hong Kong through the mainland, then paying a lawyer or accountant $$$$ to move papers was a small expense.  The trouble is that if you are tech company then lawyers and accountants are a cost center rather than a profit center.
+
+SFC - The SFC wants to protect the investor and they are serious short staffed, and their main goal is to prevent scandals.  It turns out that the easiest way of making sure that there are crypto scandals is to make sure that people can't trade crypto, so they are incentived to say no to everything.  Also SFC finds it easier to talk to lot of small companies than a lot of large companies.  One other thing is that the purpose of regulation is not necessarily to prevent something bad from happening, but to make sure you don't get blamed if something bad happens.  If the SFC forces companies to get expensive lawyers and professional services as a condition of licensing then you avoid blame.  One other frustration of crypto companies is that the SFC is very inflexible.  In other places, if you spend enough money you can get want you want, but in Hong Kong, if the SFC doesn't want you to do it, it doesn't get done, which means that after spending $$$$$ you still can't do anything.
+
+The other thing is with the SFC is that most of the work of the SFC lies with regulating HKEx which is a regulated monopoly.  This works pretty well, and so it is natural for the SFC to expect that virtual assets could work through a regulated monopoly.
+
+Internet business models - The final addition to this toxic mix is internet business models.  Grow big, get a lot of clients then lock them down.  I think one of the driving forces behind the license system was to allow a few players to lock down the Hong Kong market so that they could just get a monopoly on something and then charge money for it.
+
+The trouble with all of this is that it completely falls apart.  The whole reason that blockchain and defi exists was to work around the issues with centralized markets, and once you try to create a monopoly or oligipoly through defi, you end up killing it.
+
+
 Regulatory notes (20231006)
 ---------------------------
 Bad news.  I got off the phone with the SFC and it was obvious that we are not getting a VASP license.  It would probably be better if I wait a few days before commenting more, because I don't want to get too emotional.  This was an possible outcome and I am more disappointed than upset.
