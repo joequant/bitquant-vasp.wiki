@@ -1,5 +1,49 @@
 Welcome to the bitquant-vasp wiki!  Feel free to contact me at joequanthk
 
+Regulatory notes (20231018)
+---------------------------
+
+Just got off a call with InvestHK.  Most of the conversation was us comparing notes about what is going on
+and there are some very interesting things that I learned about what they are seeing.
+
+First of all, the indication that they have gotten from the SFC is that the SFC is only going to allow a
+few licensees with extremely tight restrictions, and that the SFC will consider loosening the restrictions
+later.  This matches my experience with the SFC.  I was hoping that with all of the talk about HK being a
+virtual asset hub, that they would be a little flexible, but that turns out not to be the case, and they
+do not want retail investors in Hong Kong to trade crypto, and the very little they have allowed is after
+a few years of being screamed at.  My sense is that this means that the regulated market in crypto is pretty
+much doomed, because SFC simply will not act fast enough to attract exchanges to HK.
+
+So I told them that I have given up getting a license, and will figure out how to structure the exchange so
+that we are in the unregulated market.
+
+But the good news is that there are lots of things going on in the unregulated market.  A lot of family offices
+from the Middle East and Southeast Asia are setting up in HK, and you have a lot of crypto VC's that are setting
+up in the unregulated market.  There is also going to be a massive demand for capital as tech companies from the
+Mainland need funding.  What I have seen in HK is that US and Western VC's have largely left HK, but because
+you have money and deals that space is going to get filled up by someone.  One thing that both he and I are seeing
+is that a lot of the crypto money in HK is quiet.
+
+This looks like an opportunity for crypto-billionaires.  Most of them are young and don't have families yet, but
+when they get kids and grandkids, they will need family offices.  And family offices aren't used to the technology of
+crypto.  
+
+Something else that is going on is that a lot of Mainland crypto companies are setting up in HK, but they have an
+interesting business model.  The tech and operations are in the Mainland, whereas the senior management and the coins
+are in HK.  This makes sense and it has to do with the issue with Mainland China.  The big problem that you have doing
+business in the Mainland is not that Xi Jinping decides to crush you.  Xi is far, far away, and if you do something
+that personally annoys him then its not going to be something random.  The problem is "local tyrants".  Suppose you set
+up a crypto company and you annoy the police chief's brother in law.  Maybe the local party boss has a relative that is 
+running a competing company and so he will use local powers to crush you.  If you tick off a local bigwig they can make life
+miserable.  The nice thing about Hong Kong is that if you annoy the local officials then there is nothing they can do to
+you.  So you put the tech people in the Mainland, and the senior management and coins stay in HK.
+
+
+
+
+
+
+
 Regulatory notes (20231014)
 ---------------------------
 
